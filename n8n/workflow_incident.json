@@ -1,0 +1,38 @@
+{
+  "name": "Agentic Incident Orchestrator - skeleton",
+  "nodes": [
+    {
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "position": [
+        250,
+        250
+      ]
+    },
+    {
+      "name": "Call Orchestrator",
+      "type": "httpRequest",
+      "position": [
+        500,
+        250
+      ]
+    },
+    {
+      "name": "Conditional",
+      "type": "if",
+      "position": [
+        750,
+        250
+      ]
+    },
+    {
+      "name": "Create SN Task",
+      "type": "servicenow",
+      "position": [
+        1000,
+        250
+      ]
+    }
+  ],
+  "connections": {}
+}

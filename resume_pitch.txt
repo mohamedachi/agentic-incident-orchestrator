@@ -1,0 +1,1 @@
+Built an Agentic Incident Resolution Orchestrator integrating ServiceNow ITSM, Google Gemini RAG, and n8n for cross-system remediation—reduced MTTR and automated safe remediation with audit-ready governance.
